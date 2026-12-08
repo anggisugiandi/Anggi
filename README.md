@@ -2,7 +2,7 @@
 
 ## Before publishing
 1. Replace `Anggi Sugiandi` in `index.html` with your real professional display name.
-2. Replace `YOUR_EMAIL@example.com` with an email address you check.
+2. Replace `anggisugiandi3@gmail.com` with an email address you check.
 3. Review every skill statement and remove anything you cannot demonstrate.
 4. Keep the Good Day Cafe page labelled as a fictional practice project. Do not present it as paid client work.
 5. Open `index.html` in a browser and test the page at desktop and phone widths.
